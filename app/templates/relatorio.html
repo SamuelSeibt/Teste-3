@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Relatório</title>
+</head>
+<body>
+    <h1>Relatório do Plano: {{plano.nome}}</h1>
+    <ul>
+        {% for valor in plano.valores %}
+            <li>Amostra {{loop.index}}: {{valor}}</li>
+        {% endfor %}
+    </ul>
+    <h3>Média: {{plano.media}}</h3>
+    
+    <button onclick="window.print()">Imprimir Relatório</button>
+    <br><br>
+    <a href="/">Novo Plano</a> | <a href="/historico">Ver Histórico</a>
+</body>
+</html>
